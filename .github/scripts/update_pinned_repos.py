@@ -50,17 +50,40 @@ LANG_LOGOS = {
     "Jupyter Notebook": ("F37626", "jupyter",  "white"),
 }
 
-ICONS = ["🔷", "📡", "🤖", "🎯", "❄️", "🏨"]
+# Per-repo icons are keyed by name so a repo keeps its chosen emoji
+# regardless of pin order (index-based assignment drifted on every sync).
+REPO_ICONS = {
+    "oxide-sloc":            "🦀",
+    "devkit":                "📡",
+    "arch-ai-tect":          "🤖",
+    "quiz-craft":            "🎯",
+    "snow-mountain-tracker": "❄️",
+    "keycard.net":           "🏨",
+}
+
+# Fallback by primary language for any newly pinned repo not listed above.
+LANG_ICONS = {
+    "Rust":       "🦀",
+    "Python":     "🐍",
+    "JavaScript": "🟨",
+    "TypeScript": "🔷",
+    "C++":        "🧩",
+    "C#":         "🎯",
+    "C":          "⚙️",
+    "Go":         "🐹",
+}
+
+DEFAULT_ICON = "📁"
 
 rows = ["| | Project | Description | Language | Stars |", "|:---:|---|---|:---:|:---:|"]
 
-for i, repo in enumerate(repos):
+for repo in repos:
     owner  = repo["owner"]["login"]
     name   = repo["name"]
     url    = repo["url"]
     desc   = (repo["description"] or "").replace("|", "\\|")
     lang   = (repo.get("primaryLanguage") or {}).get("name", "")
-    icon   = ICONS[i] if i < len(ICONS) else "📁"
+    icon   = REPO_ICONS.get(name) or LANG_ICONS.get(lang, DEFAULT_ICON)
 
     if lang in LANG_LOGOS:
         color, logo, text = LANG_LOGOS[lang]

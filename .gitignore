@@ -1,0 +1,3 @@
+# Python bytecode / caches (from .github/scripts)
+__pycache__/
+*.py[cod]

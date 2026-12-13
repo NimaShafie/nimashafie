@@ -1,0 +1,4 @@
+# Top-level dependency for the pinned-repos sync script.
+# Edit this file, then regenerate the hash-pinned lockfile with:
+#   pip-compile --generate-hashes .github/scripts/requirements.in
+requests==2.34.2
