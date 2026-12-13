@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Nima%20Shafie&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Embedded%20Systems%20%7C%20Game%20Dev&descSize=18&descAlignY=60" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Nima%20Shafie&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Embedded%20Systems%20%7C%20Game%20Dev&descSize=18&descAlignY=60" width="100%" alt="Nima Shafie — Software Engineer, Embedded Systems, Game Dev" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer+%F0%9F%92%BB;Embedded+Systems+Developer+%F0%9F%94%A7;Game+Dev+%7C+Unreal+Engine+%7C+Unity+%F0%9F%8E%AE;M.S.+Software+Engineering+Candidate+%F0%9F%8E%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer+%F0%9F%92%BB;Embedded+Systems+Developer+%F0%9F%94%A7;Game+Dev+%7C+Unreal+Engine+%7C+Unity+%F0%9F%8E%AE;M.S.+Software+Engineering+%F0%9F%8E%93" alt="Full-Stack Software Engineer · Embedded Systems Developer · Game Dev · M.S. Software Engineering" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://nimashafie.github.io/"><img src="https://img.shields.io/badge/Portfolio-nimashafie.github.io-2ea44f?style=flat-square&logo=githubpages&logoColor=white" /></a>
+  <a href="https://nimashafie.github.io/"><img src="https://img.shields.io/badge/Portfolio-nimashafie.github.io-2ea44f?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio: nimashafie.github.io" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/nimashafie/"><img src="https://img.shields.io/badge/LinkedIn-Nima%20Shafie-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nimashafie/"><img src="https://img.shields.io/badge/LinkedIn-Nima%20Shafie-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Nima Shafie" /></a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=NimaShafie&style=flat-square&color=58a6ff&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=NimaShafie&style=flat-square&color=58a6ff&label=Profile+Views" alt="Profile views" />
 </div>
 
 ---
@@ -63,19 +63,19 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NimaShafie&theme=tokyonight" width="99%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NimaShafie&theme=tokyonight" width="99%" alt="GitHub profile summary for NimaShafie" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NimaShafie&theme=tokyonight" height="160em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NimaShafie&theme=tokyonight" height="160em" alt="GitHub stats" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NimaShafie&theme=tokyonight" height="160em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NimaShafie&theme=tokyonight" height="160em" alt="Most used languages" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NimaShafie&theme=tokyonight&utcOffset=-8" height="160em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NimaShafie&theme=tokyonight&utcOffset=-8" height="160em" alt="Productive time of day" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NimaShafie&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NimaShafie&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 </div>
 
 ---
@@ -96,5 +96,5 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
 </div>

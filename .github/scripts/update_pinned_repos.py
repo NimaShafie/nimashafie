@@ -30,7 +30,22 @@ response = requests.post(
 )
 response.raise_for_status()
 
-repos = response.json()["data"]["user"]["pinnedItems"]["nodes"]
+# GraphQL returns HTTP 200 even on errors (rate limits, missing token
+# scopes, etc.), so inspect the payload instead of trusting the status.
+payload = response.json()
+if payload.get("errors"):
+    raise SystemExit(f"GitHub GraphQL returned errors: {payload['errors']}")
+
+user = (payload.get("data") or {}).get("user")
+if not user:
+    raise SystemExit(
+        "GitHub GraphQL returned no user data; check that GH_TOKEN is valid "
+        "and has the scopes needed to read pinned items."
+    )
+
+repos = user["pinnedItems"]["nodes"]
+
+DESC_MAX_LEN = 110
 
 LANG_LOGOS = {
     "Rust":           ("000",    "rust",       "white"),
@@ -81,7 +96,10 @@ for repo in repos:
     owner  = repo["owner"]["login"]
     name   = repo["name"]
     url    = repo["url"]
-    desc   = (repo["description"] or "").replace("|", "\\|")
+    desc   = (repo["description"] or "").strip()
+    if len(desc) > DESC_MAX_LEN:
+        desc = desc[: DESC_MAX_LEN - 1].rstrip() + "…"
+    desc = desc.replace("|", "\\|")
     lang   = (repo.get("primaryLanguage") or {}).get("name", "")
     icon   = REPO_ICONS.get(name) or LANG_ICONS.get(lang, DEFAULT_ICON)
 
@@ -98,7 +116,7 @@ for repo in repos:
         lang_badge = ""
 
     stars_badge = (
-        f"![](https://img.shields.io/github/stars/{owner}/{name}"
+        f"![{name} stars](https://img.shields.io/github/stars/{owner}/{name}"
         f"?style=flat-square&color=gold&labelColor=1a1b27)"
     )
 
